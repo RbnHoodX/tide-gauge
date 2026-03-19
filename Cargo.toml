@@ -1,0 +1,8 @@
+[package]
+name = "tide-gauge"
+version = "0.4.2"
+edition = "2021"
+
+[lib]
+name = "tide_gauge"
+path = "src/lib.rs"
